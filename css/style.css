@@ -1,0 +1,290 @@
+/* css/style.css - starter styles (full design comes in Step 12) */
+* { box-sizing: border-box; }
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    background: #f1f8f4;
+    color: #1b3a2a;
+}
+
+.landing {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+.landing-box {
+    background: #ffffff;
+    padding: 40px 50px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+}
+
+.landing-box h1 { color: #1f8a4c; margin-top: 0; }
+
+.btn {
+    display: inline-block;
+    padding: 10px 24px;
+    margin: 8px 6px 0;
+    background: #1f8a4c;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 6px;
+    border: 2px solid #1f8a4c;
+}
+
+.btn-outline { background: #ffffff; color: #1f8a4c; }
+
+
+
+
+/* ---------- Login and Register pages ---------- */
+.auth-page {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    
+}
+
+.auth-box {
+    background: #ffffff;
+    width: 100%;
+    max-width: 400px;
+    padding: 32px 36px;
+    border-radius: 10px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+}
+
+.auth-box h2 { margin: 0; color: #1f8a4c; text-align: center; }
+
+.auth-box .subtitle {
+    text-align: center;
+    color: #5f7d6c;
+    margin: 4px 0 20px;
+}
+
+.auth-box label {
+    display: block;
+    margin: 14px 0 6px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.auth-box input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #b7d4c3;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.auth-box input:focus { outline: none; border-color: #1f8a4c; }
+
+.btn-submit {
+    width: 100%;
+    margin-top: 22px;
+    padding: 11px;
+    background: #1f8a4c;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.btn-submit:hover { background: #17703d; }
+
+.switch-link { text-align: center; margin-top: 18px; font-size: 14px; }
+.switch-link a { color: #1f8a4c; }
+
+/* ---------- Messages ---------- */
+.alert {
+    padding: 10px 14px;
+    border-radius: 6px;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.alert-error   { background: #fdecea; color: #b3261e; border: 1px solid #f5b5b0; }
+.alert-success { background: #e6f6ec; color: #1b6b3a; border: 1px solid #a8dcbc; }
+
+
+/* ---------- Navigation bar ---------- */
+.navbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    background: #1f8a4c;
+    padding: 12px 28px;
+    color: #ffffff;
+}
+
+.navbar .brand { font-size: 18px; font-weight: bold; }
+
+.nav-links a {
+    color: #ffffff;
+    text-decoration: none;
+    margin-left: 18px;
+    padding: 6px 10px;
+    border-radius: 4px;
+}
+
+.nav-links a:hover { background: rgba(255, 255, 255, 0.2); }
+
+/* ---------- Page container and form card ---------- */
+.container { max-width: 1000px; margin: 28px auto; padding: 0 20px; }
+.container h2 { color: #1f8a4c; }
+
+.form-card {
+    background: #ffffff;
+    max-width: 520px;
+    margin: 0 auto;
+    padding: 28px 34px;
+    border-radius: 10px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+}
+
+.form-card h2 { margin-top: 0; text-align: center; }
+
+.form-card label {
+    display: block;
+    margin: 14px 0 6px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.form-card input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #b7d4c3;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.form-card input:focus { outline: none; border-color: #1f8a4c; }
+
+/* ---------- Dashboard cards ---------- */
+.stats { display: flex; gap: 20px; flex-wrap: wrap; margin: 20px 0; }
+
+.stat-card {
+    flex: 1;
+    min-width: 200px;
+    background: #ffffff;
+    padding: 22px;
+    border-radius: 10px;
+    border-left: 6px solid #1f8a4c;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.stat-warning { border-left-color: #c62828; }
+.stat-number { display: block; font-size: 34px; font-weight: bold; }
+.stat-label { color: #5f7d6c; }
+
+/* ---------- Tables ---------- */
+.table-wrap { overflow-x: auto; }
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #ffffff;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+th {
+    background: #1f8a4c;
+    color: #ffffff;
+    text-align: left;
+    padding: 12px;
+}
+
+td { padding: 11px 12px; border-bottom: 1px solid #e0ece5; }
+tr:hover td { background: #f1f8f4; }
+
+.low-stock { color: #c62828; font-weight: bold; }
+.note { color: #5f7d6c; font-size: 14px; }
+
+.link-edit, .link-delete {
+    text-decoration: none;
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: 13px;
+    color: #ffffff;
+}
+
+.link-edit { background: #1f8a4c; }
+.link-delete { background: #c62828; }
+
+/* ---------- Search form ---------- */
+.search-form { display: flex; gap: 10px; margin: 16px 0; }
+
+.search-form input {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #b7d4c3;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.search-form .btn-submit { width: auto; margin-top: 0; padding: 10px 26px; }
+
+/* ================= PHASE 4: FINAL POLISH ================= */
+
+/* ---------- Logo (from images/logo.svg) ---------- */
+.navbar .brand::before {
+    content: "";
+    display: inline-block;
+    width: 30px;
+    height: 30px;
+    margin-right: 10px;
+    vertical-align: middle;
+    background: url('../images/logo.svg') no-repeat center / contain;
+}
+
+.landing-box h1::before {
+    content: "";
+    display: block;
+    width: 76px;
+    height: 76px;
+    margin: 0 auto 12px;
+    background: url('../images/logo.svg') no-repeat center / contain;
+   
+}
+
+.auth-box h2::before {
+    content: "";
+    display: block;
+    width: 56px;
+    height: 56px;
+    margin: 0 auto 10px;
+    background: url('../images/logo.svg') no-repeat center / contain;
+}
+
+/* ---------- Table and button refinements ---------- */
+tr:nth-child(even) td { background: #f7fbf9; }
+tr:hover td { background: #e6f4ec; }
+
+.link-edit:hover   { background: #17703d; }
+.link-delete:hover { background: #a11f1f; }
+
+.btn:hover { background: #17703d; color: #ffffff; }
+.btn-outline:hover { background: #e6f4ec; color: #17703d; }
+
+.nav-links a.active { background: rgba(255, 255, 255, 0.25); }
+
+.container h3 { color: #1b3a2a; margin-top: 30px; }
+
+/* ---------- Mobile friendly ---------- */
+@media (max-width: 640px) {
+    .navbar { flex-direction: column; gap: 8px; text-align: center; }
+    .nav-links a { margin: 0 6px; display: inline-block; }
+    .landing-box { padding: 28px 22px; margin: 16px; }
+    .auth-box, .form-card { margin: 16px; padding: 24px 20px; }
+    .stats { flex-direction: column; }
+    .search-form { flex-direction: column; }
+    .search-form .btn-submit { width: 100%; }
+}
